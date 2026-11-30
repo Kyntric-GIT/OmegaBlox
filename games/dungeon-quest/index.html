@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#18233a"><title>Dungeon Quest | OmegaBlox</title><link rel="stylesheet" href="../game.css"></head>
+<body data-game="dungeon-quest">
+<header class="top"><div class="brand">OMEGA<span>BLOX</span> · EXPERIENCE</div><button id="back">← Back to OmegaBlox</button></header>
+<main class="wrap">
+ <section class="intro"><div><div class="brand">OMEGABLOX ORIGINAL</div><h1 id="gameTitle">Dungeon Quest</h1><p id="gameDescription">Explore the maze, collect the key, avoid floor traps, and reach the exit.</p></div>
+ <div class="stats"><div class="stat"><small>Score</small><strong id="score">0</strong></div><div class="stat"><small>Status</small><strong id="status">Ready</strong></div></div></section>
+ <section class="board"><canvas id="game" width="960" height="540" aria-label="Dungeon Quest gameplay"></canvas>
+ <div class="bar"><span id="controls">Move: WASD / Arrow keys · Jump: Space or ↑ · Restart: R</span><div class="actions"><button id="restart">↻ Restart</button><button class="secondary" id="back2" onclick="location.href='../../index.html#catalog'">Exit game</button></div></div></section>
+ <div class="touch"><button data-key="ArrowLeft">←</button><button data-key="ArrowUp">↑ / Jump</button><button data-key="ArrowDown">↓</button><button data-key="ArrowRight">→</button></div>
+ <p class="foot">A standalone OmegaBlox browser game · Progress is a local demo and is not synced to an account.</p>
+</main><script src="../runtime.js"></script></body></html>
